@@ -66,10 +66,18 @@
       0 0 140px rgba(255,120,160,.18);
     animation:rise 1.6s cubic-bezier(.22,.72,.24,1) forwards;
   }
-  .words span:nth-child(1){animation-delay:.45s}
-  .words span:nth-child(2){animation-delay:.92s}
-  .words span:nth-child(3){animation-delay:1.39s}
-  .words span:nth-child(4){animation-delay:1.86s}
+  
+  /* 第一行：我我我我 (延迟 0.5s 开始) */
+  .words:nth-of-type(1) span:nth-child(1){animation-delay:0.5s}
+  .words:nth-of-type(1) span:nth-child(2){animation-delay:1.0s}
+  .words:nth-of-type(1) span:nth-child(3){animation-delay:1.5s}
+  .words:nth-of-type(1) span:nth-child(4){animation-delay:2.0s}
+
+  /* 第二行：你你你你 (延迟 2.5s 开始，等第一行出完) */
+  .words:nth-of-type(2) span:nth-child(1){animation-delay:2.5s}
+  .words:nth-of-type(2) span:nth-child(2){animation-delay:3.0s}
+  .words:nth-of-type(2) span:nth-child(3){animation-delay:3.5s}
+  .words:nth-of-type(2) span:nth-child(4){animation-delay:4.0s}
 
   @keyframes rise{
     to{opacity:1;transform:none;filter:blur(0)}
