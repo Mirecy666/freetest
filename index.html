@@ -68,16 +68,17 @@
   }
   
   /* 第一行：我我我我 (延迟 0.5s 开始) */
-  .words:nth-of-type(2) span:nth-child(1){animation-delay:0.5s}
-  .words:nth-of-type(2) span:nth-child(2){animation-delay:1.0s}
-  .words:nth-of-type(2) span:nth-child(3){animation-delay:1.5s}
-  .words:nth-of-type(2) span:nth-child(4){animation-delay:2.0s}
+  .row1 span:nth-child(1){animation-delay:0.5s}
+  .row1 span:nth-child(2){animation-delay:1.0s}
+  .row1 span:nth-child(3){animation-delay:1.5s}
+  .row1 span:nth-child(4){animation-delay:2.0s}
 
   /* 第二行：你你你你 (延迟 2.5s 开始，等第一行出完) */
- .words:nth-of-type(2) span:nth-child(1){animation-delay:0.5s}
-.words:nth-of-type(2) span:nth-child(2){animation-delay:1.0s}
-.words:nth-of-type(2) span:nth-child(3){animation-delay:1.5s}
-.words:nth-of-type(2) span:nth-child(4){animation-delay:2.0s}
+  .row2 span:nth-child(1){animation-delay:2.5s}
+  .row2 span:nth-child(2){animation-delay:3.0s}
+  .row2 span:nth-child(3){animation-delay:3.5s}
+  .row2 span:nth-child(4){animation-delay:4.0s}
+
   @keyframes rise{
     to{opacity:1;transform:none;filter:blur(0)}
   }
@@ -114,8 +115,9 @@
 <body>
 <div class="glow"></div>
 <canvas id="c"></canvas>
-<div class="words"><span>死</span><span>妈</span><span>东</span><span>西</span></div>
- <div class="words"><span>我</span><span>操</span><span>你</span><span>妈</span></div>
+<!-- 这里加上了 row1 和 row2 类名 -->
+<div class="words row1"><span>我</span><span>操</span><span>你</span><span>妈</span></div>
+<div class="words row2"><span>死</span><span>妈</span><span>东</span><span>西</span></div>
 <div class="sign"></div>
 
 <script>
